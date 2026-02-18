@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.brain {
+  position: relative;
+  height: 100vh;
+  /* background-image: url(/assets/noise\ background.png); */
+  overflow: hidden;
+  background: linear-gradient(
+    to bottom right,
+    #ffd0d0,
+    #ffdd9f,
+    #fffac6,
+    #cdebc0,
+    #9bc5e8,
+    #e7d5ff
+  );
+}
+
+.fragment {
+  position: absolute;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  cursor: grab;
+}
+.fragment img {
+  width: 10rem;
+  height: auto;
+}
+
+.fragment.dragging {
+  cursor: grabbing;
+}
+
+button {
+  margin: 2rem 2rem;
+  padding: 0.5rem 1rem;
+  border-radius: 5rem;
+  cursor: pointer;
+  background: linear-gradient(
+    to bottom right,
+    #ffd0d0,
+    #ffdd9f,
+    #fffac6,
+    #cdebc0,
+    #9bc5e8,
+    #e7d5ff
+  );
+}
